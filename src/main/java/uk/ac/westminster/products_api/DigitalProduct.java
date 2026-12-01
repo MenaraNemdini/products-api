@@ -3,6 +3,7 @@ package uk.ac.westminster.products_api;
 public class DigitalProduct extends Product {
     private String downloadUrl;
     private double fileSizeMB;
+    private double discountedPrice;
 
 
     public DigitalProduct(Long id, String name, double price, String downloadUrl, double fileSizeMB) {
@@ -45,7 +46,7 @@ public class DigitalProduct extends Product {
     }
 
     public void setDiscountedPrice(double disocuntedPrice){
-        this.discountedPrice= discountedPrice
+        this.discountedPrice= discountedPrice;
     }
 
 }

@@ -37,11 +37,15 @@ public abstract class Product {
     }
 
     public void setPrice(double price) {
+        if (price < 0) {
+            throw new IllegalArgumentException("Price cannot be negative");
+        }
+
         this.price = price;
     }
 
-    public String getSummary(){
-        return "Product Name: "+getName()+"Price: "+ getPrice();
+    public String getSummary() {
+        return "Product Name: " + getName() + "Price: " + getPrice();
     }
 
     public abstract void applyDiscount(double rate);
